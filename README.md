@@ -1,24 +1,46 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Abdulrahman Mughal. Data science, AI and automation"></picture>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Abdulrahman Mughal, Data Science and AI">
+</p>
 
-I'm a Data Science student at the University of Jeddah, expected to graduate in June 2027. I build working projects with data and AI: a model that detects fractures in X-rays, a dashboard that tracks food supply risk, and assistants that handle email and tasks.
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdulrahmanmughal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/Abdulrehman-DS?tab=repositories"><img src="https://img.shields.io/badge/Projects-View_all-13294b?style=for-the-badge&logo=github&logoColor=white" alt="View all projects"></a>
+</p>
 
-I test my models against simple baselines and publish the result, even when the baseline wins. I'm now learning more about software engineering, backend and system architecture.
+## About me
+
+I turn data into working projects: models, dashboards and AI automations. I compare my models with simple baselines and explain what works and what does not.
 
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Abdulrehman-DS/bone-fracture-classification"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bone-fracture-dark.svg"><img src="assets/bone-fracture-light.svg" width="400" alt="Bone Fracture Classification: detects fractures in X-ray crops, 94.5% fracture accuracy, 65.2% on six classes"></picture></a>
-  <a href="https://github.com/Abdulrehman-DS/supplyguard-saudi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/supplyguard-dark.svg"><img src="assets/supplyguard-light.svg" width="400" alt="SupplyGuard Saudi: dashboard that scores the supply risk of five Saudi food imports"></picture></a>
-  <a href="https://github.com/Abdulrehman-DS/Ai-email-assistant-n8n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-assistant-dark.svg"><img src="assets/email-assistant-light.svg" width="400" alt="AI Email Assistant: sorts Gmail with an LLM, sends alerts and drafts replies"></picture></a>
-  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/world-cup-dark.svg"><img src="assets/world-cup-light.svg" width="400" alt="World Cup 2026 Predictor: estimates each team's chances from 10,000 simulated tournaments"></picture></a>
-  <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bitcoin-dark.svg"><img src="assets/bitcoin-light.svg" width="400" alt="Bitcoin Price Prediction: three models tested against a simple guess"></picture></a>
-  <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-dark.svg"><img src="assets/telegram-light.svg" width="400" alt="Telegram Task Assistant: turns messages into tasks and reminders"></picture></a>
+  <a href="https://github.com/Abdulrehman-DS/bone-fracture-classification"><img src="assets/bone-fracture.svg" width="400" alt="Bone Fracture Classification: finds fractures in X-ray crops with 94.5% accuracy"></a>
+  <a href="https://github.com/Abdulrehman-DS/supplyguard-saudi"><img src="assets/supplyguard.svg" width="400" alt="SupplyGuard Saudi: dashboard that scores supply risk for five food imports"></a>
+  <a href="https://github.com/Abdulrehman-DS/Ai-email-assistant-n8n"><img src="assets/email-assistant.svg" width="400" alt="AI Email Assistant: sorts Gmail messages, sends alerts and drafts replies"></a>
+  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><img src="assets/world-cup.svg" width="400" alt="World Cup 2026 Predictor: simulates the tournament 10,000 times"></a>
+  <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><img src="assets/bitcoin.svg" width="400" alt="Bitcoin Price Prediction: compares three models with a simple baseline"></a>
+  <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><img src="assets/telegram.svg" width="400" alt="Telegram Task Assistant: turns messages into tasks and reminders"></a>
 </p>
 
-## Tools and certification
+## Tools
 
-**Used in these projects:** Python, pandas, scikit-learn, PyTorch, TensorFlow, Streamlit, n8n, Docker
+**Machine learning**
 
-**Certification:** [Data Analyst Associate](https://www.datacamp.com/certificate/DAA0011038186510), DataCamp, December 2026
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/abdulrahmanmughal/)
+**Data and dashboards**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Automation**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_bots-26A5E4?style=flat-square&logo=telegram&logoColor=white)

@@ -11,7 +11,7 @@
 
 ### I'm a Data Science student who builds working projects with data, AI and automation.
 
-My projects include a model that detects fractures in X-rays, a dashboard that tracks food supply risk, and assistants that handle email and tasks. I test my models against simple baselines and publish the result, even when the baseline wins.
+My World Cup 2026 model picked both finalists and the champion before the first match was played. My other projects include a model that detects fractures in X-rays, a dashboard that tracks food supply risk, and assistants that handle email and tasks. I test my models against simple baselines and publish the result, even when the baseline wins.
 
 I study at the University of Jeddah and expect to graduate in June 2027. I'm now learning more about software engineering, backend and system architecture.
 
@@ -21,7 +21,7 @@ I study at the University of Jeddah and expect to graduate in June 2027. I'm now
   <a href="https://github.com/Abdulrehman-DS/bone-fracture-classification"><img src="assets/bone-fracture.svg" width="400" alt="Bone Fracture Classification: finds fractures in X-ray crops with 94.5% accuracy"></a>
   <a href="https://github.com/Abdulrehman-DS/supplyguard-saudi"><img src="assets/supplyguard.svg" width="400" alt="SupplyGuard Saudi: dashboard that scores supply risk for five food imports"></a>
   <a href="https://github.com/Abdulrehman-DS/Ai-email-assistant-n8n"><img src="assets/email-assistant.svg" width="400" alt="AI Email Assistant: sorts Gmail messages, sends alerts and drafts replies"></a>
-  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><img src="assets/world-cup.svg" width="400" alt="World Cup 2026 Predictor: simulates the tournament 10,000 times"></a>
+  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><img src="assets/world-cup.svg" width="400" alt="World Cup 2026 Predictor: picked both finalists and the champion, Spain, before the tournament started"></a>
   <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><img src="assets/bitcoin.svg" width="400" alt="Bitcoin Price Prediction: compares three models with a simple baseline"></a>
   <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><img src="assets/telegram.svg" width="400" alt="Telegram Task Assistant: turns messages into tasks and reminders"></a>
 </p>

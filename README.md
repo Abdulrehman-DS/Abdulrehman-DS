@@ -9,7 +9,11 @@
 
 ## About me
 
-I turn data into working projects: models, dashboards and AI automations. I compare my models with simple baselines and explain what works and what does not.
+### I'm a Data Science student who builds working projects with data, AI and automation.
+
+My projects include a model that detects fractures in X-rays, a dashboard that tracks food supply risk, and assistants that handle email and tasks. I test my models against simple baselines and publish the result, even when the baseline wins.
+
+I study at the University of Jeddah and expect to graduate in June 2027. I'm now learning more about software engineering, backend and system architecture.
 
 ## Projects
 
@@ -21,6 +25,10 @@ I turn data into working projects: models, dashboards and AI automations. I comp
   <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><img src="assets/bitcoin.svg" width="400" alt="Bitcoin Price Prediction: compares three models with a simple baseline"></a>
   <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><img src="assets/telegram.svg" width="400" alt="Telegram Task Assistant: turns messages into tasks and reminders"></a>
 </p>
+
+## Certification
+
+**[Data Analyst Associate](https://www.datacamp.com/certificate/DAA0011038186510)**, DataCamp, December 2026
 
 ## Tools
 
@@ -37,6 +45,8 @@ I turn data into working projects: models, dashboards and AI automations. I comp
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 **Automation**

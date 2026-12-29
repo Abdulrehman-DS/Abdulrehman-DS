@@ -9,9 +9,7 @@
 
 ## About me
 
-### I build working projects with data, AI and automation.
-
-Data Science student at the University of Jeddah, class of 2027. My World Cup 2026 model picked both finalists and the champion before the first match was played.
+### Data Science student at the University of Jeddah, with a broad interest in artificial intelligence, data-driven systems, and automation.
 
 ## Projects
 

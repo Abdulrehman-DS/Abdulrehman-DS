@@ -9,11 +9,9 @@
 
 ## About me
 
-### I'm a Data Science student who builds working projects with data, AI and automation.
+### I build working projects with data, AI and automation.
 
-My World Cup 2026 model picked both finalists and the champion before the first match was played. My other projects include a model that detects fractures in X-rays, a dashboard that tracks food supply risk, and assistants that handle email and tasks. I test my models against simple baselines and publish the result, even when the baseline wins.
-
-I study at the University of Jeddah and expect to graduate in June 2027. I'm now learning more about software engineering, backend and system architecture.
+Data Science student at the University of Jeddah, class of 2027. My World Cup 2026 model picked both finalists and the champion before the first match was played.
 
 ## Projects
 

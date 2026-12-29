@@ -14,12 +14,12 @@ I turn data into working projects: models, dashboards and AI automations. I comp
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Abdulrehman-DS/bone-fracture-classification"><img src="assets/bone-fracture.svg" width="330" alt="Bone Fracture Classification: finds fractures in X-ray crops with 94.5% accuracy"></a>
-  <a href="https://github.com/Abdulrehman-DS/supplyguard-saudi"><img src="assets/supplyguard.svg" width="330" alt="SupplyGuard Saudi: dashboard that scores supply risk for five food imports"></a>
-  <a href="https://github.com/Abdulrehman-DS/Ai-email-assistant-n8n"><img src="assets/email-assistant.svg" width="330" alt="AI Email Assistant: sorts Gmail messages, sends alerts and drafts replies"></a>
-  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><img src="assets/world-cup.svg" width="330" alt="World Cup 2026 Predictor: simulates the tournament 10,000 times"></a>
-  <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><img src="assets/bitcoin.svg" width="330" alt="Bitcoin Price Prediction: compares three models with a simple baseline"></a>
-  <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><img src="assets/telegram.svg" width="330" alt="Telegram Task Assistant: turns messages into tasks and reminders"></a>
+  <a href="https://github.com/Abdulrehman-DS/bone-fracture-classification"><img src="assets/bone-fracture.svg" width="400" alt="Bone Fracture Classification: finds fractures in X-ray crops with 94.5% accuracy"></a>
+  <a href="https://github.com/Abdulrehman-DS/supplyguard-saudi"><img src="assets/supplyguard.svg" width="400" alt="SupplyGuard Saudi: dashboard that scores supply risk for five food imports"></a>
+  <a href="https://github.com/Abdulrehman-DS/Ai-email-assistant-n8n"><img src="assets/email-assistant.svg" width="400" alt="AI Email Assistant: sorts Gmail messages, sends alerts and drafts replies"></a>
+  <a href="https://github.com/Abdulrehman-DS/world-cup-2026-predictor"><img src="assets/world-cup.svg" width="400" alt="World Cup 2026 Predictor: simulates the tournament 10,000 times"></a>
+  <a href="https://github.com/Abdulrehman-DS/bitcoin-price-prediction"><img src="assets/bitcoin.svg" width="400" alt="Bitcoin Price Prediction: compares three models with a simple baseline"></a>
+  <a href="https://github.com/Abdulrehman-DS/telegram-task-assistant-n8n"><img src="assets/telegram.svg" width="400" alt="Telegram Task Assistant: turns messages into tasks and reminders"></a>
 </p>
 
 ## Tools

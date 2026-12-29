@@ -9,7 +9,7 @@
 
 ## About me
 
-I turn data into working projects: models, dashboards and AI automations. I test each model against a simple baseline and write down what works and what does not.
+I turn data into working projects: models, dashboards and AI automations. I compare my models with simple baselines and explain what works and what does not.
 
 ## Projects
 
